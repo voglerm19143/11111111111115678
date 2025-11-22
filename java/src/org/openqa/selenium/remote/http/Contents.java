@@ -89,6 +89,10 @@ public class Contents {
     return new FileContentSupplier(file);
   }
 
+  public static Supplier fromStream(InputStream stream, long length) {
+    return new InputStreamContentSupplier(stream, length);
+  }
+
   public static Supplier bytes(byte[] bytes) {
     return new BytesContentSupplier(bytes);
   }
